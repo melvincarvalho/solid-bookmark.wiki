@@ -1,16 +1,12 @@
 # Getting Started
 
-Getting started with bookmarks, in 2 staps
+Getting started with bookmarks, in two steps
 
-## Create a bookmark file
-
-    create bookmarks.ttl in your solid public folder
-
-The file should be empty
-
-## Create a type index
+## Navigate to your settings directory
 
     open /settings/publicTypeIndex.ttl
+
+## Create a type index
 
 add the following entry
 
@@ -19,3 +15,5 @@ add the following entry
     solid:forClass bookmark:Bookmark;
     solid:instance </public/bookmarks.ttl> .
 ```
+
+Now your bookmarks will be stored in `/public/bookmarks.ttl`
