@@ -11,8 +11,8 @@ Getting started with bookmarks, in two steps
 add the following entry
 
 ```
-<#Bookmark> a solid:TypeRegistration;
-    solid:forClass http://www.w3.org/2002/01/bookmark#Bookmark;
+<#Bookmark> a solid:TypeRegistration ;
+    solid:forClass <http://www.w3.org/2002/01/bookmark#Bookmark> ;
     solid:instance </public/bookmarks.ttl> .
 ```
 
